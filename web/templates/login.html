@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Вход — NixChek</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body class="auth-page">
+<div class="blood-left"></div>
+<div class="blood-right"></div>
+
+<div class="auth-box">
+  <div class="auth-skull">☠</div>
+  <h1>NIXCHEK</h1>
+  <p class="auth-sub">// Панель администратора</p>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for cat, msg in messages %}
+      <div class="alert alert-{{cat}}">
+        {% if cat == 'success' %}✓{% else %}✕{% endif %} {{ msg }}
+      </div>
+    {% endfor %}
+  {% endwith %}
+
+  <form method="POST" class="auth-form">
+    <div class="form-group">
+      <label>// EMAIL</label>
+      <input type="email" name="email" placeholder="admin@example.com" required autofocus>
+    </div>
+    <div class="form-group">
+      <label>// ПАРОЛЬ</label>
+      <input type="password" name="password" placeholder="••••••••" required>
+    </div>
+    <div class="form-remember">
+      <label class="checkbox-label">
+        <input type="checkbox" name="remember" checked>
+        <span class="checkbox-custom"></span>
+        Запомнить меня на 30 дней
+      </label>
+    </div>
+    <button type="submit" class="btn btn-blood btn-block">[ ВОЙТИ ]</button>
+  </form>
+
+  <div class="auth-footer">
+    Нет доступа?
+    <a href="{{ url_for('register') }}">Подать заявку на регистрацию</a>
+  </div>
+</div>
+</body>
+</html>

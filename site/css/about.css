@@ -1,0 +1,113 @@
+/* About page styles */
+.about-hero {
+  padding: 100px 24px 60px;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, rgba(123,47,255,0.15) 0%, transparent 60%);
+}
+.about-tag {
+  color: #7b2fff; font-size: 12px;
+  letter-spacing: 3px; margin-bottom: 16px; opacity: 0.8;
+}
+.about-hero h1 {
+  font-size: 52px; font-weight: 900;
+  letter-spacing: 4px; margin-bottom: 16px;
+}
+.acc-purple {
+  background: linear-gradient(135deg, #7b2fff, #4f46e5);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.about-sub { color: #6b6b8a; font-size: 17px; }
+
+.about-section { padding: 80px 24px; }
+.about-alt { background: #0a0a12; }
+.about-label {
+  font-size: 11px; color: #7b2fff;
+  letter-spacing: 3px; margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.about-section h2 {
+  font-size: 30px; font-weight: 800;
+  margin-bottom: 24px; color: #e2e2f0;
+}
+.about-grid {
+  display: flex; gap: 60px; align-items: center; flex-wrap: wrap;
+}
+.about-text { flex: 1; min-width: 280px; }
+.about-text p {
+  color: #6b6b8a; font-size: 15px;
+  line-height: 1.8; margin-bottom: 16px;
+}
+.about-stats {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 1px; flex-shrink: 0;
+  border: 1px solid #1e1e2e;
+}
+.astat {
+  background: #16161f; padding: 24px 32px; text-align: center;
+  transition: background 0.2s;
+}
+.astat:hover { background: #1e1e2e; }
+.astat-num {
+  font-size: 36px; font-weight: 900;
+  background: linear-gradient(135deg, #7b2fff, #4f46e5);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.astat-lbl { font-size: 12px; color: #6b6b8a; margin-top: 4px; }
+
+.principles-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+  gap: 1px; border: 1px solid #1e1e2e;
+}
+.principle-card {
+  background: #16161f; padding: 32px 24px;
+  transition: all 0.2s; border-left: 2px solid transparent;
+}
+.principle-card:hover {
+  background: #1a1a2a;
+  border-left-color: #7b2fff;
+}
+.p-icon { font-size: 32px; margin-bottom: 16px; }
+.principle-card h3 {
+  font-size: 13px; font-weight: 700;
+  letter-spacing: 2px; color: #7b2fff;
+  margin-bottom: 10px;
+}
+.principle-card p { color: #6b6b8a; font-size: 13px; line-height: 1.7; }
+
+.team-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 12px;
+}
+.team-card {
+  background: #16161f; border: 1px solid #1e1e2e;
+  border-radius: 12px; padding: 28px; text-align: center;
+  transition: all 0.2s;
+}
+.team-card:hover {
+  border-color: #7b2fff;
+  box-shadow: 0 0 20px rgba(123,47,255,0.15);
+  transform: translateY(-4px);
+}
+.team-avatar { font-size: 40px; margin-bottom: 14px; }
+.team-name {
+  font-size: 16px; font-weight: 800;
+  letter-spacing: 2px; color: #e2e2f0; margin-bottom: 6px;
+}
+.team-role {
+  font-size: 12px; color: #7b2fff;
+  margin-bottom: 10px; letter-spacing: 1px;
+}
+.team-desc { font-size: 13px; color: #6b6b8a; line-height: 1.6; }
+
+.about-cta {
+  padding: 80px 24px;
+  background: radial-gradient(ellipse at 50% 50%, rgba(123,47,255,0.1) 0%, transparent 60%);
+}
+.about-cta h2 { font-size: 32px; font-weight: 800; color: #e2e2f0; }
+
+.footer {
+  background: #000; border-top: 1px solid #1e1e2e; padding: 24px;
+  color: #3a3a5a; font-size: 13px;
+}
+.footer-brand { font-size: 16px; font-weight: bold; letter-spacing: 2px; color: #e2e2f0; }
+.footer-brand .skull, .footer-brand .acc { color: #7b2fff; }

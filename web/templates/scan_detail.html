@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Проверка #{{ scan.id }}{% endblock %}
+{% block content %}
+<div style="display:flex;align-items:center;gap:16px;margin-bottom:20px">
+  <h2>Проверка #{{ scan.id }}</h2>
+  <span class="badge badge-{{ 'green' if scan.status == 'ЧИСТО' else ('red' if scan.status == 'ПОДОЗРИТЕЛЬНО' else 'orange') }}" style="font-size:1em">{{ scan.status }}</span>
+</div>
+
+<div class="stats-grid" style="margin-bottom:24px">
+  <div class="stat-card"><div class="stat-label">Дата</div><div class="stat-value" style="font-size:1em">{{ scan.datetime }}</div></div>
+  <div class="stat-card"><div class="stat-label">Игра</div><div class="stat-value">{{ scan.game.upper() }}</div></div>
+  <div class="stat-card"><div class="stat-label">Тип</div><div class="stat-value">{{ scan.scan_type }}</div></div>
+  <div class="stat-card"><div class="stat-label">Файлов</div><div class="stat-value blue">{{ scan.files_scanned }}</div></div>
+  <div class="stat-card"><div class="stat-label">Процессов</div><div class="stat-value">{{ scan.procs_scanned }}</div></div>
+  <div class="stat-card"><div class="stat-label">Найдено</div><div class="stat-value red">{{ scan.suspicious_count }}</div></div>
+  <div class="stat-card"><div class="stat-label">Риск-очки</div><div class="stat-value orange">{{ scan.risk_score }}</div></div>
+  <div class="stat-card"><div class="stat-label">Время</div><div class="stat-value">{{ "%.1f"|format(scan.duration) }}с</div></div>
+</div>
+
+<div style="display:flex;gap:8px;margin-bottom:20px">
+  <a href="{{ url_for('download_report', scan_id=scan.id, fmt='html') }}" class="btn btn-success">🌐 Скачать HTML</a>
+  <a href="{{ url_for('download_report', scan_id=scan.id, fmt='txt') }}" class="btn">📄 Скачать TXT</a>
+  <a href="{{ url_for('history') }}" class="btn">← Назад</a>
+</div>
+
+{% if scan.items %}
+<h3>Найденные объекты ({{ scan.items|length }})</h3>
+<table class="data-table">
+  <thead>
+    <tr><th>Тип</th><th>Имя</th><th>Путь</th><th>Причина</th><th>Риск</th></tr>
+  </thead>
+  <tbody>
+    {% for item in scan.items %}
+    <tr>
+      <td>{{ item.type.upper() }}</td>
+      <td>{{ item.name }}</td>
+      <td style="font-size:0.8em;word-break:break-all">{{ item.path }}</td>
+      <td>{{ item.reason }}</td>
+      <td><span class="badge badge-{{ 'red' if item.risk_level in ('critical','high') else 'orange' }}">{{ item.risk_level.upper() }}</span></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div style="text-align:center;padding:40px;color:#4caf50;font-size:1.2em">
+  ✅ Подозрительных объектов не найдено
+</div>
+{% endif %}
+{% endblock %}

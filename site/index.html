@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>☠ ANTICHEAT CHECKER — Никто не спрячется</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<!-- Частицы крови -->
+<div class="blood-drops" id="bloodDrops"></div>
+
+<!-- Навигация -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a class="nav-brand" href="#">
+      <span class="skull">☠</span> ANTICHEAT<span class="acc">CHECKER</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#features">ВОЗМОЖНОСТИ</a></li>
+      <li><a href="#games">ИГРЫ</a></li>
+      <li><a href="#download">СКАЧАТЬ</a></li>
+      <li><a href="#pricing">ТАРИФЫ</a></li>
+      <li><a href="#docs">ДОКУМЕНТАЦИЯ</a></li>
+      <li><a href="about.html">О НАС</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="container hero-content">
+    <div class="hero-left">
+      <div class="hero-tag">// ВЕРСИЯ 1.0 — ДОСТУПНА СЕЙЧАС</div>
+      <h1>НИКТО<br><span class="blood-text">НЕ СПРЯЧЕТСЯ</span></h1>
+      <p class="hero-desc">
+        Профессиональный инструмент для администраторов игровых серверов.<br>
+        Обнаруживает читы, инжекторы, отладчики и подозрительные процессы<br>
+        в Minecraft, CS2, Rust, GTA V, Valorant и EFT.
+      </p>
+      <div class="hero-btns">
+        <a href="#download" class="btn btn-blood btn-xl">
+          <span class="btn-icon">⬇</span> СКАЧАТЬ БЕСПЛАТНО
+        </a>
+        <a href="#features" class="btn btn-ghost btn-xl">УЗНАТЬ БОЛЬШЕ</a>
+      </div>
+      <div class="hero-badges">
+        <span class="hbadge">✓ Бесплатно</span>
+        <span class="hbadge">✓ Windows 10/11</span>
+        <span class="hbadge">✓ Не собирает личные данные</span>
+        <span class="hbadge">✓ 200+ сигнатур читов</span>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="terminal">
+        <div class="term-header">
+          <div class="term-dots">
+            <span class="tdot red"></span>
+            <span class="tdot yellow"></span>
+            <span class="tdot green"></span>
+          </div>
+          <span class="term-title">ANTICHEAT CHECKER v1.0</span>
+        </div>
+        <div class="term-body">
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">SYS</span><span class="t-dim">]</span> Инициализация базы сигнатур...</div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">SYS</span><span class="t-dim">]</span> Загружено <span class="t-bright">200+</span> сигнатур читов</div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">SYS</span><span class="t-dim">]</span> Игра: <span class="t-bright">CS2</span></div>
+          <div class="term-line t-gap"></div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-orange">SCN</span><span class="t-dim">]</span> Сканирование запущено...</div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-orange">SCN</span><span class="t-dim">]</span> Проверено файлов: <span class="t-bright">4 821</span></div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-orange">SCN</span><span class="t-dim">]</span> Процессов: <span class="t-bright">87</span></div>
+          <div class="term-line t-gap"></div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">!!!</span><span class="t-dim">]</span> <span class="t-red">УГРОЗА: aimware.dll</span></div>
+          <div class="term-line"><span class="t-dim">     </span>причина: известный CS2 чит</div>
+          <div class="term-line"><span class="t-dim">     </span>риск: <span class="t-red">CRITICAL</span></div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">!!!</span><span class="t-dim">]</span> <span class="t-red">УГРОЗА: vac_bypass.exe</span></div>
+          <div class="term-line"><span class="t-dim">     </span>причина: обход VAC-защиты</div>
+          <div class="term-line t-gap"></div>
+          <div class="term-line"><span class="t-dim">[</span><span class="t-red">RES</span><span class="t-dim">]</span> <span class="t-red blink">☠ ПОДОЗРИТЕЛЬНО — 2 УГРОЗЫ</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Статистика -->
+<section class="stats-bar">
+  <div class="container stats-bar-inner">
+    <div class="sbar-item"><span class="sbar-num">200+</span><span class="sbar-lbl">сигнатур читов</span></div>
+    <div class="sbar-sep">|</div>
+    <div class="sbar-item"><span class="sbar-num">6</span><span class="sbar-lbl">поддерживаемых игр</span></div>
+    <div class="sbar-sep">|</div>
+    <div class="sbar-item"><span class="sbar-num">50+</span><span class="sbar-lbl">подозрительных процессов</span></div>
+    <div class="sbar-sep">|</div>
+    <div class="sbar-item"><span class="sbar-num">3</span><span class="sbar-lbl">режима сканирования</span></div>
+    <div class="sbar-sep">|</div>
+    <div class="sbar-item"><span class="sbar-num">100%</span><span class="sbar-lbl">приватность</span></div>
+  </div>
+</section>
+
+<!-- Возможности -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header">
+      <div class="sec-tag">// ВОЗМОЖНОСТИ</div>
+      <h2>ЧТО УМЕЕТ <span class="blood-text">ЧЕКЕР</span></h2>
+    </div>
+    <div class="features-grid">
+
+      <div class="feat-card">
+        <div class="feat-icon">🔍</div>
+        <div class="feat-content">
+          <h3>ПРОВЕРКА ФАЙЛОВ</h3>
+          <p>Сканирование по именам, SHA-256 хэшам и цифровым подписям. 200+ сигнатур известных читов и лоадеров.</p>
+          <ul class="feat-list">
+            <li>Поиск по имени файла</li>
+            <li>Проверка SHA-256 хэша</li>
+            <li>Цифровая подпись (PowerShell)</li>
+            <li>Анализ расширений</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-icon">⚙</div>
+        <div class="feat-content">
+          <h3>АНАЛИЗ ПРОЦЕССОВ</h3>
+          <p>Обнаружение запущенных читов, инжекторов, отладчиков и инструментов реверс-инжиниринга.</p>
+          <ul class="feat-list">
+            <li>50+ известных угроз</li>
+            <li>Cheat Engine, x64dbg, IDA</li>
+            <li>Инжекторы DLL</li>
+            <li>Снифферы трафика</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-icon">📊</div>
+        <div class="feat-content">
+          <h3>СИСТЕМА УГРОЗ</h3>
+          <p>Четырёхуровневая шкала риска с понятными вердиктами для каждого обнаруженного объекта.</p>
+          <ul class="feat-list">
+            <li>CRITICAL / HIGH / MEDIUM / LOW</li>
+            <li>Риск-очки (0–100+)</li>
+            <li>Вердикт: ЧИСТО / ПОДОЗРИТЕЛЬНО</li>
+            <li>Причина каждого обнаружения</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-icon">📄</div>
+        <div class="feat-content">
+          <h3>ОТЧЁТЫ</h3>
+          <p>Экспорт детальных отчётов в TXT и HTML. Только технические данные — без паролей и личной информации.</p>
+          <ul class="feat-list">
+            <li>Экспорт в TXT</li>
+            <li>Красивый HTML-отчёт</li>
+            <li>История всех проверок</li>
+            <li>SQLite база данных</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-icon">⚡</div>
+        <div class="feat-content">
+          <h3>3 РЕЖИМА РАБОТЫ</h3>
+          <p>Быстрая проверка игровых папок, полное сканирование системы или выбор конкретной папки.</p>
+          <ul class="feat-list">
+            <li>Быстрая — только игровые папки</li>
+            <li>Полная — вся система</li>
+            <li>Папка — любой путь</li>
+            <li>Многопоточное сканирование</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feat-card">
+        <div class="feat-icon">🛡</div>
+        <div class="feat-content">
+          <h3>ПРИВАТНОСТЬ</h3>
+          <p>Программа не собирает пароли, cookies, историю браузера или личные файлы. Только техническая информация.</p>
+          <ul class="feat-list">
+            <li>Нет сбора паролей</li>
+            <li>Нет чтения cookies</li>
+            <li>Пропуск личных папок</li>
+            <li>Открытый исходный код</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Игры -->
+<section class="section section-alt" id="games">
+  <div class="container">
+    <div class="section-header">
+      <div class="sec-tag">// ПОДДЕРЖКА</div>
+      <h2>ПОДДЕРЖИВАЕМЫЕ <span class="blood-text">ИГРЫ</span></h2>
+    </div>
+    <div class="games-grid">
+      <div class="game-card">
+        <div class="game-icon">⛏</div>
+        <div class="game-name">MINECRAFT</div>
+        <div class="game-count">50+ сигнатур</div>
+        <div class="game-cheats">Wurst, Meteor, LiquidBounce, Vape, Future...</div>
+      </div>
+      <div class="game-card">
+        <div class="game-icon">🔫</div>
+        <div class="game-name">CS2</div>
+        <div class="game-count">50+ сигнатур</div>
+        <div class="game-cheats">Aimware, Skeet, NeverLose, Fatality, OnetAP...</div>
+      </div>
+      <div class="game-card">
+        <div class="game-icon">🏝</div>
+        <div class="game-name">RUST</div>
+        <div class="game-count">40+ сигнатур</div>
+        <div class="game-cheats">EzFrags, Radar, Aimbot, ESP, No-Recoil...</div>
+      </div>
+      <div class="game-card">
+        <div class="game-icon">🚗</div>
+        <div class="game-name">GTA V / FIVEM</div>
+        <div class="game-count">40+ сигнатур</div>
+        <div class="game-cheats">Kiddion, Cherax, 2Take1, Stand, Eulen...</div>
+      </div>
+      <div class="game-card">
+        <div class="game-icon">🎯</div>
+        <div class="game-name">VALORANT</div>
+        <div class="game-count">30+ сигнатур</div>
+        <div class="game-cheats">ESP, Aimbot, Vanguard Bypass, Spinbot...</div>
+      </div>
+      <div class="game-card">
+        <div class="game-icon">🪖</div>
+        <div class="game-name">EFT / TARKOV</div>
+        <div class="game-count">30+ сигнатур</div>
+        <div class="game-cheats">Radar, Loot ESP, Aimbot, No-Recoil...</div>
+      </div>
+      <div class="game-card game-card-add">
+        <div class="game-icon">➕</div>
+        <div class="game-name">СВОЯ ИГРА</div>
+        <div class="game-count">JSON конфиг</div>
+        <div class="game-cheats">Добавьте любую игру через cheat_signatures.json</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Скачать -->
+<section class="section download-section" id="download">
+  <div class="container">
+    <div class="section-header">
+      <div class="sec-tag">// ЗАГРУЗКА</div>
+      <h2>СКАЧАТЬ <span class="blood-text">ЧЕКЕР</span></h2>
+    </div>
+
+    <div class="download-grid">
+      <div class="dl-card dl-main">
+        <div class="dl-badge">РЕКОМЕНДУЕТСЯ</div>
+        <div class="dl-icon">🪟</div>
+        <div class="dl-name">Windows (Python)</div>
+        <div class="dl-desc">Требуется Python 3.10+<br>Windows 10 / 11 (x64)</div>
+        <div class="dl-version">Версия 1.0 · ~50 KB</div>
+        <a href="anticheat-checker.zip" class="btn btn-blood btn-block">
+          ⬇ СКАЧАТЬ ZIP
+        </a>
+        <div class="dl-install">
+          <div class="dl-install-title">// Установка:</div>
+          <pre>pip install -r requirements.txt
+python main.py</pre>
+        </div>
+      </div>
+
+      <div class="dl-card">
+        <div class="dl-icon">📦</div>
+        <div class="dl-name">Исходный код</div>
+        <div class="dl-desc">Полный исходный код<br>Python 3.10+ / PyQt6</div>
+        <div class="dl-version">GitHub · MIT License</div>
+        <a href="#" class="btn btn-ghost btn-block">⬡ GitHub</a>
+        <div class="dl-install">
+          <div class="dl-install-title">// Клонирование:</div>
+          <pre>git clone https://github.com/
+  anticheat-checker
+python main.py</pre>
+        </div>
+      </div>
+
+      <div class="dl-card">
+        <div class="dl-icon">🌐</div>
+        <div class="dl-name">Веб-панель</div>
+        <div class="dl-desc">Панель администратора<br>Flask · порт 5000</div>
+        <div class="dl-version">Входит в комплект</div>
+        <a href="#" class="btn btn-ghost btn-block">ДОКУМЕНТАЦИЯ</a>
+        <div class="dl-install">
+          <div class="dl-install-title">// Запуск:</div>
+          <pre>python start_web.py
+# → localhost:5000
+# admin / admin123</pre>
+        </div>
+      </div>
+    </div>
+
+    <div class="sys-req">
+      <div class="sec-tag" style="margin-bottom:16px">// СИСТЕМНЫЕ ТРЕБОВАНИЯ</div>
+      <div class="req-grid">
+        <div class="req-item"><span class="req-label">ОС</span><span class="req-val">Windows 10 / 11 (x64)</span></div>
+        <div class="req-item"><span class="req-label">Python</span><span class="req-val">3.10 или выше</span></div>
+        <div class="req-item"><span class="req-label">RAM</span><span class="req-val">256 MB+</span></div>
+        <div class="req-item"><span class="req-label">Диск</span><span class="req-val">50 MB</span></div>
+        <div class="req-item"><span class="req-label">Права</span><span class="req-val">Администратор (рекомендуется)</span></div>
+        <div class="req-item"><span class="req-label">Сеть</span><span class="req-val">Не требуется</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Тарифы -->
+<section class="section section-alt" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div class="sec-tag">// ТАРИФЫ</div>
+      <h2>ВЫБЕРИ <span class="blood-text">ПЛАН</span></h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-name">FREE</div>
+        <div class="price-amount">0 ₽</div>
+        <div class="price-period">навсегда</div>
+        <ul class="price-feats">
+          <li class="ok">Desktop-приложение</li>
+          <li class="ok">Быстрая проверка</li>
+          <li class="ok">6 игр</li>
+          <li class="ok">200+ сигнатур</li>
+          <li class="ok">Отчёты TXT/HTML</li>
+          <li class="ok">История (SQLite)</li>
+          <li class="no">Веб-панель</li>
+          <li class="no">Командный доступ</li>
+          <li class="no">API</li>
+        </ul>
+        <a href="#download" class="btn btn-ghost btn-block">СКАЧАТЬ</a>
+      </div>
+      <div class="price-card price-featured">
+        <div class="price-crown">☠ ПОПУЛЯРНЫЙ</div>
+        <div class="price-name">PRO</div>
+        <div class="price-amount">599 ₽</div>
+        <div class="price-period">в месяц</div>
+        <ul class="price-feats">
+          <li class="ok">Всё из FREE</li>
+          <li class="ok">Веб-панель</li>
+          <li class="ok">До 10 администраторов</li>
+          <li class="ok">Полная проверка системы</li>
+          <li class="ok">Приоритетные обновления</li>
+          <li class="ok">Поддержка 24/7</li>
+          <li class="no">API доступ</li>
+          <li class="no">Кастомные правила</li>
+          <li class="no">Белая метка</li>
+        </ul>
+        <a href="#" class="btn btn-blood btn-block">НАЧАТЬ</a>
+      </div>
+      <div class="price-card">
+        <div class="price-name">TEAM</div>
+        <div class="price-amount">1999 ₽</div>
+        <div class="price-period">в месяц</div>
+        <ul class="price-feats">
+          <li class="ok">Всё из PRO</li>
+          <li class="ok">Неограниченные адм.</li>
+          <li class="ok">REST API</li>
+          <li class="ok">Кастомные сигнатуры</li>
+          <li class="ok">Белая метка</li>
+          <li class="ok">Интеграция Discord</li>
+          <li class="ok">Кастомные правила</li>
+          <li class="ok">SLA 99.9%</li>
+          <li class="ok">Выделенный менеджер</li>
+        </ul>
+        <a href="#" class="btn btn-ghost btn-block">СВЯЗАТЬСЯ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Документация -->
+<section class="section" id="docs">
+  <div class="container">
+    <div class="section-header">
+      <div class="sec-tag">// ДОКУМЕНТАЦИЯ</div>
+      <h2>БЫСТРЫЙ <span class="blood-text">СТАРТ</span></h2>
+    </div>
+    <div class="docs-grid">
+      <div class="doc-card">
+        <div class="doc-num">01</div>
+        <h4>УСТАНОВКА</h4>
+        <p>Скачайте архив, установите Python 3.10+</p>
+        <pre><code>cd anticheat-checker
+pip install -r requirements.txt</code></pre>
+      </div>
+      <div class="doc-card">
+        <div class="doc-num">02</div>
+        <h4>ЗАПУСК ЧЕКЕРА</h4>
+        <p>Запустите desktop-приложение</p>
+        <pre><code>python main.py</code></pre>
+      </div>
+      <div class="doc-card">
+        <div class="doc-num">03</div>
+        <h4>ВЕБ-ПАНЕЛЬ</h4>
+        <p>Запустите панель администратора</p>
+        <pre><code>python start_web.py
+# localhost:5000</code></pre>
+      </div>
+      <div class="doc-card">
+        <div class="doc-num">04</div>
+        <h4>СВОЯ ИГРА</h4>
+        <p>Добавьте игру в JSON-конфиг</p>
+        <pre><code>data/cheat_signatures.json
+{
+  "mygame": {
+    "known_cheats": [...],
+    "suspicious_extensions": [...]
+  }
+}</code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="skull">☠</span> ANTICHEAT<span class="acc">CHECKER</span>
+    </div>
+    <div class="footer-links">
+      <a href="#features">Возможности</a>
+      <a href="#download">Скачать</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#docs">Документация</a>
+    </div>
+    <div class="footer-note">
+      Только технические данные · Пароли и личные файлы не проверяются
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>

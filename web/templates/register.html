@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Заявка — NixChek</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/admin.css') }}">
+</head>
+<body class="auth-page">
+<div class="blood-left"></div>
+<div class="blood-right"></div>
+
+<div class="auth-box auth-box-wide">
+  <div class="auth-skull">☠</div>
+  <h1>ЗАЯВКА НА ДОСТУП</h1>
+  <p class="auth-sub">// Заявка будет рассмотрена владельцем</p>
+
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% for cat, msg in messages %}
+      <div class="alert alert-{{cat}}">
+        {% if cat == 'success' %}✓{% else %}✕{% endif %} {{ msg }}
+      </div>
+    {% endfor %}
+  {% endwith %}
+
+  <form method="POST" class="auth-form">
+    <div class="form-row">
+      <div class="form-group">
+        <label>// EMAIL <span class="req">*</span></label>
+        <input type="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <div class="form-group">
+        <label>// ИМЯ ПОЛЬЗОВАТЕЛЯ <span class="req">*</span></label>
+        <input type="text" name="username" placeholder="AdminName" required minlength="3">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>// ПАРОЛЬ <span class="req">*</span></label>
+        <input type="password" name="password" placeholder="Минимум 6 символов" required minlength="6">
+      </div>
+      <div class="form-group">
+        <label>// ПОВТОРИТЕ ПАРОЛЬ <span class="req">*</span></label>
+        <input type="password" name="password2" placeholder="••••••••" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>// ПРИЧИНА ЗАПРОСА ДОСТУПА</label>
+      <textarea name="reason" placeholder="Укажите зачем вам нужен доступ к панели..." rows="3"></textarea>
+    </div>
+
+    <div class="register-notice">
+      <span class="notice-icon">ℹ</span>
+      После отправки заявки владелец получит уведомление и рассмотрит запрос.
+      Вы сможете войти только после одобрения.
+    </div>
+
+    <button type="submit" class="btn btn-blood btn-block">[ ОТПРАВИТЬ ЗАЯВКУ ]</button>
+  </form>
+
+  <div class="auth-footer">
+    Уже есть аккаунт?
+    <a href="{{ url_for('login') }}">Войти</a>
+  </div>
+</div>
+</body>
+</html>

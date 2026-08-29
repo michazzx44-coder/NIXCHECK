@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block title %}Панель{% endblock %}
+{% block content %}
+
+<div class="page-header">
+  <h2>ПАНЕЛЬ УПРАВЛЕНИЯ</h2>
+  <span class="page-sub">// Добро пожаловать,
+    <span class="{% if user.role == 'owner' %}owner-name{% else %}admin-name{% endif %}">
+      {{ user.username }}
+    </span>
+    {% if user.role == 'owner' %}
+      <span class="role-badge owner">★ ВЛАДЕЛЕЦ</span>
+    {% else %}
+      <span class="role-badge admin">ADMIN</span>
+    {% endif %}
+  </span>
+</div>
+
+<!-- Уведомление о новых заявках (только владелец) -->
+{% if user.role == 'owner' and pending_count > 0 %}
+<div class="owner-alert">
+  <span class="oa-icon">⚠</span>
+  <span>Новых заявок на регистрацию: <strong>{{ pending_count }}</strong></span>
+  <a href="{{ url_for('owner_requests') }}" class="btn btn-sm btn-blood" style="margin-left:16px">
+    Рассмотреть →
+  </a>
+</div>
+{% endif %}
+
+<!-- Статистика -->
+<div class="stats-grid">
+  <div class="stat-card">
+    <div class="stat-label">ВСЕГО ПРОВЕРОК</div>
+    <div class="stat-value blue">{{ stats.total_scans }}</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">ЧИСТЫХ</div>
+    <div class="stat-value green">{{ stats.clean_scans }}</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-label">ПОДОЗРИТЕЛЬНЫХ</div>
+    <div class="stat-value red">{{ stats.suspicious_scans }}</div>
+  </div>
+  {% for game, cnt in stats.by_game.items() %}
+  <div class="stat-card">
+    <div class="stat-label">{{ game.upper() }}</div>
+    <div class="stat-value">{{ cnt }}</div>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- Последние проверки -->
+<div class="section-title" style="margin-top:32px">
+  <span class="sec-icon">▶</span> ПОСЛЕДНИЕ ПРОВЕРКИ
+</div>
+
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>ДАТА</th><th>ИГРА</th><th>ТИП</th>
+      <th>ВЕРДИКТ</th><th>НАЙДЕНО</th><th>ДЕЙСТВИЯ</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for row in history %}
+    <tr>
+      <td>{{ row.datetime }}</td>
+      <td>{{ row.game.upper() }}</td>
+      <td>{{ row.scan_type }}</td>
+      <td>
+        <span class="badge
+          {% if row.status == 'ЧИСТО' %}badge-green
+          {% elif row.status == 'ПОДОЗРИТЕЛЬНО' %}badge-red
+          {% else %}badge-orange{% endif %}">
+          {{ row.status }}
+        </span>
+      </td>
+      <td>
+        {% if row.suspicious_count > 0 %}
+          <span style="color:#ff0000;font-weight:bold">{{ row.suspicious_count }}</span>
+        {% else %}
+          <span style="color:#006622">0</span>
+        {% endif %}
+      </td>
+      <td>
+        <a href="{{ url_for('scan_detail', scan_id=row.id) }}" class="btn btn-sm">Подробно</a>
+        <a href="{{ url_for('download_report', scan_id=row.id, fmt='html') }}" class="btn btn-sm btn-success">HTML</a>
+      </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="6" class="empty-cell">Нет данных</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+{% endblock %}

@@ -1,0 +1,150 @@
+{
+  "minecraft": {
+    "known_cheats": [
+      "wurst", "meteor", "liquidbounce", "aristois", "impact", "future",
+      "vape", "astolfo", "novoline", "sigma", "wolfram", "baritone",
+      "autoclicker", "killaura", "aimbot", "xray", "esp", "bhop",
+      "weepcraft", "huzuni", "nodus", "lemon", "hurricane", "deminq",
+      "haste", "inertia", "rise", "rusherhack", "wintality", "remix",
+      "salhack", "drip", "entropy", "autumn", "tenacity", "chaos",
+      "lambda", "pyro", "velocity", "flex", "beanstalk", "solstice",
+      "zenith", "azura", "bleach", "sargent", "eternity", "nova",
+      "dragonfly", "meteor_client", "ghost_client", "cheatbreaker_bypass",
+      "jello", "fabric_hack", "forge_cheat", "optifine_bypass",
+      "crystal_pvp", "scaffoldhack", "flyhack", "speedhack", "timer",
+      "scaffold", "nofall", "antiknockback", "reach_hack", "crit_hack",
+      "aura", "triggerbot_mc", "autoblock", "longjump"
+    ],
+    "suspicious_extensions": [".jar", ".zip", ".litemod", ".class"],
+    "suspicious_paths": [
+      ".minecraft\\mods",
+      ".minecraft\\versions",
+      "AppData\\Roaming\\.minecraft"
+    ],
+    "known_hashes": {}
+  },
+  "cs2": {
+    "known_cheats": [
+      "aimware", "skeet", "neverlose", "fatality", "onetap", "gamesense",
+      "supreme", "osiris", "anubis", "lethality", "nixware", "primordial",
+      "wallhack", "triggerbot", "bhop_script", "spinbot",
+      "injector", "loader", "cheat_loader", "hack_loader",
+      "csgo_hack", "cs2_cheat", "vac_bypass", "hvh_loader",
+      "pandora", "interwebz", "legitbot", "doubletap", "resolver",
+      "ragebot", "backtrack", "antiaim", "fakelag", "fakeangle",
+      "noflash_hack", "nosmoke_hack", "radarhack", "bhop_cs",
+      "speedhack_cs", "norecoil_cs", "nospread_cs", "aimlock",
+      "autofire", "burstfire", "headshotbot", "flick_bot",
+      "cs2_injector", "valve_bypass", "sv_cheats_bypass",
+      "silentaim", "predictionaim", "memoryread_cs",
+      "espbox", "boneesp", "playerlist_hack", "soundesp",
+      "chams_hack", "glowwall", "wireframe_hack",
+      "knifebot", "bombbot", "dropshotbot",
+      "csgo_multihack", "cstrike_hack", "counter_hack",
+      "leetway", "sxe_bypass", "esea_bypass", "faceit_bypass"
+    ],
+    "suspicious_extensions": [".dll", ".exe", ".sys", ".vdf"],
+    "suspicious_paths": [
+      "Steam\\steamapps\\common\\Counter-Strike Global Offensive",
+      "Steam\\steamapps\\common\\Counter-Strike 2"
+    ],
+    "known_hashes": {}
+  },
+  "rust": {
+    "known_cheats": [
+      "rustaholic", "radar_hack", "rust_aimbot", "esp_rust", "rust_cheat",
+      "ezfrags", "hwid_spoofer", "oxide_cheat", "rust_hack", "no_recoil",
+      "speedhack_rust", "flyhack_rust", "teleport_hack",
+      "rust_esp", "item_esp", "player_esp", "animal_esp",
+      "norecoil_rust", "nodrop_rust", "fullbright_rust",
+      "autoclick_rust", "silent_rust", "aimbot_rust",
+      "rust_injector", "rust_loader", "rusthax",
+      "rustilities", "rustopia", "rust_exploit",
+      "gather_hack", "loot_esp", "raid_esp",
+      "stash_esp", "ore_esp", "hemp_esp",
+      "rust_undetected", "oxide_hack", "umod_hack",
+      "skinchanger_rust", "autoturret_hack", "helicopter_hack",
+      "bradley_hack", "monument_hack", "pvp_script_rust",
+      "bhop_rust", "super_speed_rust", "instant_heal"
+    ],
+    "suspicious_extensions": [".dll", ".exe", ".sys", ".cfg"],
+    "suspicious_paths": [
+      "Steam\\steamapps\\common\\Rust"
+    ],
+    "known_hashes": {}
+  },
+  "gta5": {
+    "known_cheats": [
+      "kiddion", "modest_menu", "luna_cheat", "vanisher", "cherax",
+      "eulen", "impulse", "midnight", "2take1", "stand_menu",
+      "menyoo", "simple_trainer", "nativetrainer",
+      "fivem_cheat", "gta_injector", "scripthook_exploit",
+      "aimbot_gta", "god_mode_trainer", "money_hack",
+      "orbital_cannon_hack", "teleport_gta", "vehicle_spawn_hack",
+      "mission_hack", "lobby_crash", "kick_player_hack",
+      "ceo_hack", "vip_hack", "mc_hack",
+      "bunker_hack", "nightclub_hack", "arcade_hack",
+      "casino_hack", "rockstar_bypass", "ban_bypass_gta",
+      "modder_menu", "grief_menu", "troll_menu",
+      "recovery_menu", "money_drop", "rp_drop",
+      "rageplugin", "scripthookv", "dsound_bypass",
+      "dinput8_bypass", "fivem_bypass", "ragemp_hack",
+      "altv_hack", "object_esp", "npc_esp",
+      "vehicle_esp", "player_esp_gta", "blip_hack",
+      "minimap_hack", "godmode_bypass", "no_ragdoll"
+    ],
+    "suspicious_extensions": [".asi", ".dll", ".exe", ".log", ".psf"],
+    "suspicious_paths": [
+      "Steam\\steamapps\\common\\Grand Theft Auto V",
+      "Rockstar Games\\GTA V",
+      "FiveM\\FiveM.app"
+    ],
+    "known_hashes": {}
+  },
+  "valorant": {
+    "known_cheats": [
+      "valorant_hack", "valorant_cheat", "valorant_aimbot",
+      "valorant_esp", "valorant_wallhack", "vanguard_bypass",
+      "valorant_injector", "valorant_loader", "valorant_undetected",
+      "valorant_triggerbot", "valorant_spinbot", "valorant_bhop",
+      "valorant_norecoil", "valorant_silent", "valorant_ragebot",
+      "valorant_legitbot", "valorant_skinchanger",
+      "valo_hack", "valo_cheat", "valo_aimbot",
+      "riot_bypass", "easy_anticheat_bypass",
+      "hyperion_bypass", "battleye_bypass",
+      "vanguard_spoofer", "hwid_bypass_valo",
+      "seraphack", "hivemind_valo", "nemesis_valo",
+      "phantom_valo", "specter_valo", "guardian_bypass",
+      "odin_hack", "sheriff_hack", "phantom_hack"
+    ],
+    "suspicious_extensions": [".dll", ".exe", ".sys"],
+    "suspicious_paths": [
+      "Riot Games\\VALORANT",
+      "AppData\\Local\\VALORANT"
+    ],
+    "known_hashes": {}
+  },
+  "eft": {
+    "known_cheats": [
+      "eft_hack", "eft_cheat", "eft_esp", "eft_aimbot",
+      "tarkov_hack", "tarkov_cheat", "tarkov_esp",
+      "tarkov_aimbot", "tarkov_radar", "tarkov_loot_esp",
+      "tarkov_player_esp", "tarkov_wallhack",
+      "escape_from_tarkov_hack", "bsg_bypass",
+      "easyanticheat_bypass_eft", "eft_injector",
+      "eft_loader", "eft_undetected", "eft_silent",
+      "eft_norecoil", "eft_noswing", "eft_speedhack",
+      "eft_teleport", "eft_item_filter", "eft_loot_filter",
+      "battlestate_bypass", "unity_hack_eft",
+      "mono_hack_eft", "memory_read_eft",
+      "eft_ragebot", "eft_spinbot", "nikita_hack",
+      "reshala_hack", "gluhar_hack", "bossesp_eft"
+    ],
+    "suspicious_extensions": [".dll", ".exe", ".sys", ".cfg"],
+    "suspicious_paths": [
+      "Battlestate Games\\EFT",
+      "Battlestate Games\\Escape from Tarkov"
+    ],
+    "known_hashes": {}
+  }
+}

@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% block title %}Заявки{% endblock %}
+{% block content %}
+
+<div class="page-header">
+  <h2><span class="skull">☠</span> ЗАЯВКИ НА РЕГИСТРАЦИЮ</h2>
+  <span class="page-sub">// Только владелец видит этот раздел</span>
+</div>
+
+<!-- ═══ ОЖИДАЮЩИЕ ЗАЯВКИ ═══════════════════════════════════════════════════ -->
+<div class="section-title">
+  <span class="sec-icon">⏳</span> ОЖИДАЮТ РАССМОТРЕНИЯ
+  {% if pending %}
+    <span class="badge-count">{{ pending|length }}</span>
+  {% endif %}
+</div>
+
+{% if pending %}
+<div class="requests-grid">
+  {% for req in pending %}
+  <div class="request-card request-pending">
+    <div class="req-header">
+      <div class="req-name">{{ req.username }}</div>
+      <div class="req-date">{{ req.datetime }}</div>
+    </div>
+    <div class="req-email">
+      <span class="req-label">EMAIL:</span> {{ req.email }}
+    </div>
+    {% if req.reason %}
+    <div class="req-reason">
+      <span class="req-label">ПРИЧИНА:</span>
+      <span class="req-reason-text">{{ req.reason }}</span>
+    </div>
+    {% endif %}
+    <div class="req-actions">
+      <form method="POST" action="{{ url_for('approve_request', req_id=req.id) }}" style="display:inline">
+        <button type="submit" class="btn btn-approve"
+                onclick="return confirm('Одобрить {{ req.username }} ({{ req.email }})?')">
+          ✓ ОДОБРИТЬ
+        </button>
+      </form>
+      <form method="POST" action="{{ url_for('reject_request', req_id=req.id) }}" style="display:inline">
+        <button type="submit" class="btn btn-reject"
+                onclick="return confirm('Отклонить заявку от {{ req.username }}?')">
+          ✕ ОТКЛОНИТЬ
+        </button>
+      </form>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+  <div class="empty-icon">✓</div>
+  <div>Новых заявок нет</div>
+</div>
+{% endif %}
+
+<!-- ═══ АКТИВНЫЕ АДМИНИСТРАТОРЫ ════════════════════════════════════════════ -->
+<div class="section-title" style="margin-top:40px">
+  <span class="sec-icon">👤</span> АКТИВНЫЕ АДМИНИСТРАТОРЫ
+  <span class="sec-count">{{ admins|length }}</span>
+</div>
+
+{% if admins %}
+<table class="data-table">
+  <thead>
+    <tr>
+      <th>#</th><th>ИМЯ</th><th>EMAIL</th><th>РОЛЬ</th><th>ДОБАВЛЕН</th><th>ДЕЙСТВИЕ</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for a in admins %}
+    <tr>
+      <td>{{ a.id }}</td>
+      <td><strong>{{ a.username }}</strong></td>
+      <td>{{ a.email }}</td>
+      <td><span class="role-badge admin">ADMIN</span></td>
+      <td>{{ a.datetime }}</td>
+      <td>
+        <form method="POST" action="{{ url_for('remove_admin', admin_id=a.id) }}" style="display:inline">
+          <button type="submit" class="btn btn-sm btn-reject"
+                  onclick="return confirm('Удалить администратора {{ a.username }}?')">
+            ✕ Удалить
+          </button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div class="empty-state">
+  <div class="empty-icon">—</div>
+  <div>Нет зарегистрированных администраторов</div>
+</div>
+{% endif %}
+
+<!-- ═══ ОТКЛОНЁННЫЕ ЗАЯВКИ ══════════════════════════════════════════════════ -->
+{% if rejected %}
+<div class="section-title" style="margin-top:40px">
+  <span class="sec-icon">✕</span> ОТКЛОНЁННЫЕ ЗАЯВКИ
+  <span class="sec-count muted">{{ rejected|length }}</span>
+</div>
+<table class="data-table">
+  <thead>
+    <tr><th>ИМЯ</th><th>EMAIL</th><th>ДАТА ЗАЯВКИ</th><th>ПРИЧИНА</th></tr>
+  </thead>
+  <tbody>
+    {% for req in rejected %}
+    <tr class="row-rejected">
+      <td>{{ req.username }}</td>
+      <td>{{ req.email }}</td>
+      <td>{{ req.datetime }}</td>
+      <td>{{ req.reason or '—' }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}История{% endblock %}
+{% block content %}
+<h2>📋 История проверок</h2>
+<table class="data-table">
+  <thead>
+    <tr><th>#</th><th>Дата/Время</th><th>Игра</th><th>Тип</th><th>Статус</th><th>Файлов</th><th>Найдено</th><th>Риск</th><th>Время</th><th>Действия</th></tr>
+  </thead>
+  <tbody>
+    {% for row in rows %}
+    <tr>
+      <td>{{ row.id }}</td>
+      <td>{{ row.datetime }}</td>
+      <td>{{ row.game.upper() }}</td>
+      <td>{{ row.scan_type }}</td>
+      <td><span class="badge badge-{{ 'green' if row.status == 'ЧИСТО' else ('red' if row.status == 'ПОДОЗРИТЕЛЬНО' else 'orange') }}">{{ row.status }}</span></td>
+      <td>{{ row.files_scanned }}</td>
+      <td>{{ row.suspicious_count }}</td>
+      <td>{{ row.risk_score }}</td>
+      <td>{{ "%.1f"|format(row.duration) }}с</td>
+      <td>
+        <a href="{{ url_for('scan_detail', scan_id=row.id) }}" class="btn btn-sm">📄</a>
+        <a href="{{ url_for('download_report', scan_id=row.id, fmt='html') }}" class="btn btn-sm btn-success">HTML</a>
+        <a href="{{ url_for('download_report', scan_id=row.id, fmt='txt') }}" class="btn btn-sm">TXT</a>
+      </td>
+    </tr>
+    {% else %}
+    <tr><td colspan="10" style="text-align:center;color:#666">Нет данных</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}
